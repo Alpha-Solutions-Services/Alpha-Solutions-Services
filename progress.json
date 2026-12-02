@@ -1,0 +1,132 @@
+{
+  "$schema_comment": "Source of truth for README progress bars. Update percent (0-100) and status when shipping. Run: node scripts/render-progress.mjs",
+  "updated": "2026-08-21",
+  "products": [
+    {
+      "id": "marketing",
+      "url": "https://www.alphasolutions.software",
+      "name": "Alpha Marketing Site",
+      "repo": "alpha-solutions",
+      "blurb": "Brand, services, portfolio, and lead capture",
+      "status": "Live",
+      "percent": 95
+    },
+    {
+      "id": "portal",
+      "url": "https://portal.alphasolutions.software",
+      "name": "Client Sales Portal",
+      "repo": "ALPHA-Portal",
+      "blurb": "Client CRM — deals, contracts, projects, tickets, live milestones",
+      "status": "Live · Active",
+      "percent": 92
+    },
+    {
+      "id": "house",
+      "url": "https://software.alphasolutions.software",
+      "name": "Software House",
+      "repo": "Software",
+      "blurb": "Internal delivery OS — queue, board, roles, product progress tracker, Alpha Assistant",
+      "status": "Live · Active",
+      "percent": 92
+    },
+    {
+      "id": "tms",
+      "url": "https://tms.alphasolutions.software/",
+      "name": "Alpha TMS",
+      "repo": "TMS",
+      "blurb": "Freight TMS for dispatchers, carriers, and drivers",
+      "status": "Live",
+      "percent": 90
+    },
+    {
+      "id": "learn",
+      "url": "https://learndispatch.alphasolutions.software/",
+      "name": "Learn Dispatch",
+      "repo": "Learn-Dispatch",
+      "blurb": "Professional truck dispatcher training — modules, quizzes, certificates",
+      "status": "Live",
+      "percent": 85
+    },
+    {
+      "id": "academy",
+      "url": "https://academy.alphasolutions.software",
+      "name": "Alpha Academy",
+      "repo": "Alpha-Academy",
+      "blurb": "Academy marketing and learning surfaces",
+      "status": "Live",
+      "percent": 70
+    },
+    {
+      "id": "ai",
+      "url": "https://ai.alphasolutions.software/",
+      "name": "Alpha AI / Universe OS",
+      "repo": "AI",
+      "blurb": "Staff AI console, tools, and Universe command surface",
+      "status": "Live",
+      "percent": 51
+    },
+    {
+      "id": "giftify",
+      "url": "https://giftify.alphasolutions.software/",
+      "name": "Giftify",
+      "repo": "Giftify",
+      "blurb": "E-commerce + AI chatbot commerce stack",
+      "status": "Live",
+      "percent": 50
+    },
+    {
+      "id": "freight",
+      "url": "https://afn.alphasolutions.software/",
+      "name": "Alpha Freight Network",
+      "repo": "Freight",
+      "blurb": "Dispatching, compliance, and training for US trucking operations",
+      "status": "Live",
+      "percent": 87
+    },
+    {
+      "id": "sales",
+      "url": "https://freightsales.alphasolutions.software/",
+      "name": "AFN Sales CRM",
+      "repo": "AFN-S",
+      "blurb": "Sales desk and freight sales operations",
+      "status": "Building",
+      "percent": 82
+    },
+    {
+      "id": "pos",
+      "url": "https://posapp.alphasolutions.software/",
+      "name": "Alpha Store POS Pro",
+      "repo": "Alpha-Store-POS-PRO",
+      "blurb": "Point-of-sale for retail / store operations",
+      "status": "Building",
+      "percent": 90
+    },
+    {
+      "id": "accounts",
+      "url": null,
+      "name": "Accounts",
+      "repo": "Accounts",
+      "blurb": "Internal accounting and finance tooling",
+      "status": "In progress",
+      "percent": 42
+    },
+    {
+      "id": "extension",
+      "url": null,
+      "name": "Alpha Freight Extension",
+      "repo": "Alpha-Freight-Extension",
+      "blurb": "Browser extension for freight workflows",
+      "status": "In progress",
+      "percent": 63
+    },
+    {
+      "id": "studio",
+      "url": "https://www.alphasolutions.software",
+      "name": "Sanity Studio",
+      "repo": "studio-alpha-solutions-services-llc",
+      "blurb": "CMS for alphasolutions.software content",
+      "status": "Live",
+      "percent": 90
+    }
+  ]
+}
